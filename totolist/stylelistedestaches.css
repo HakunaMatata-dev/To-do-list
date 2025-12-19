@@ -1,0 +1,78 @@
+/* Page liste des taches */
+header {
+    background-image: url("/totolist/Images/Font.webp");
+    background-repeat: repeat-x ;
+    padding: 20px;
+}
+    /* Titre et menu de navigation */
+    h1 {
+        text-align: center;
+        font-size: 100px;
+        margin : auto;
+        color : orange;
+    }
+
+    #menu-barre {
+        display: flex;
+        gap : 20px;
+        justify-content : center;
+        background-color: white;
+        margin: 0px 100px 0 100px;
+        padding : 0 10px 0 10px;
+    }
+    .menu-lien {
+        text-decoration: none;
+        font-size : 25px;
+        color : orange;
+    }
+
+    #entete {
+        padding-left: 50px;
+    }
+
+    h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+/* Style de la todolist */
+    #btn-nvlletache {
+        font-size: 25px;
+    }
+
+    #listeafaire {
+        border-collapse: collapse;
+        margin: 20px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    td, th {
+        padding: 10px;
+    }
+
+    .action-termine {
+        background-color: #90EE90;
+    }
+
+    .action-afaire {
+        background-color: #ADD8E6;
+    }
+
+/* Style pour le bouton nouvelle tâche */
+#form-nvlletache {
+    display: none;
+    border-style: solid;
+    border-radius: 12px;
+    flex-direction: column;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    gap : 10px;
+    background-color: #F0F0F2;
+}
+
+#btn-form-nvlletache {
+    padding: 10px;
+    font-size: 20px;
+}
